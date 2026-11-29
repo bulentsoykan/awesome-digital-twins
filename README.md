@@ -334,6 +334,7 @@ Digital twins virtually represent a physical system by learning predictive model
 Tools and APIs for connecting AI agents to digital twin systems.
 
 - [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Enables autonomous agents to establish verifiable identities when interacting with digital twin data pipelines. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+- [Awesome AECO MCP](https://github.com/awesome-aeco/awesome-aeco-mcp) - Read-only MCP server for searching a curated catalog of open-source AECO tools, including building digital twin, IoT and BIM libraries. Hosted at `https://mcp.awesome-aeco.org/mcp`.
 
 ## Platforms/Engines
 
