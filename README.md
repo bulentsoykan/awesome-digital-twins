@@ -157,6 +157,7 @@ Digital twins virtually represent a physical system by learning predictive model
 - [OpenDigitalTwin-Dev/OpenDigitalTwin: This is an open source CAX project for digital twins.](https://github.com/OpenDigitalTwin-Dev/OpenDigitalTwin)
 - [whitelightning450/Machine-Learning-Water-Systems-Model: This machine learning workflow demonstrates a framework to function a digital twin of a systems dynamics model for urban water system seasonal water system reliability, resilience, and vulnerability analysis.](https://github.com/whitelightning450/Machine-Learning-Water-Systems-Model)
 - [PacktPublishing/Building-Industrial-Digital-Twin: Building Industrial Digital Twin - Packt Publishing](https://github.com/PacktPublishing/Building-Industrial-Digital-Twin)
+- [Alex-2t/home-twin: Live 3D digital twin of a home in Home Assistant, built from a photo of its floor plan, with lights, doors, climate and sensors in sync](https://github.com/Alex-2t/home-twin)
 
 ## Selected Papers
 
