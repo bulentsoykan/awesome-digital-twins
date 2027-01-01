@@ -230,6 +230,7 @@ Digital twins virtually represent a physical system by learning predictive model
 - [Vertexvis/digital-twin-demo: Map time series and other digital twin data to sensors and visualize them in 3D using the Vertex Platform.](https://github.com/Vertexvis/digital-twin-demo)
 - [Vertex Developer Portal - 3D Visualization Engine](https://developer.vertexvis.com/)
 - [Vertex Platform Plans & Pricing - Vertex Software](https://vertexvis.com/pricing/3d-platform)
+- [BotsTest AI Lab](https://ai.botstest.com/) - Interactive browser 3D physics and robotics simulator combining MuJoCo 4.2.0 WASM, Rapier3D WASM, and Cannon-es with Three.js WebGL rendering across 74 robot models and 35 scenes
 
 ## Miscellaneous
 
